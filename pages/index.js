@@ -49,16 +49,15 @@ const Page = () => {
         About me
       </Heading>
         <Paragraph>
-          I am a graduate student at Purdue University pursuing a Master of Technology in Deception Engineering, with an expected graduation in Spring 2027. 
-          I'm seeking entry-level full-time roles in network IT infrastructure or system administration.
+          I am a graduate student at Purdue University pursuing a Master of Science, with an expected graduation in Spring 2027. 
+          My primary focus is on building and managing reliable networked systems.
         </Paragraph>
        <Paragraph> 
-          My primary focus is on building and managing reliable networked systems. 
           I enjoy designing and deploying environments, then optimizing them to ensure they operate efficiently. 
-          I value stability and performance first, followed by layering in security access controls to strengthen the system over time.
+          I value stability and performance first, followed by layering in security access controls to strengthen systems over time. 
         </Paragraph>
         <Paragraph>
-          I have hands-on experience working with Linux systems, network configurations, and network troubleshooting.
+          I have hands-on experience working with Linux systems, network configurations, and network troubleshooting. 
           I'm primarily interested in roles that allow me to work directly with systems and learn best practices for maintaining secure, dependable environments.
        </Paragraph>
         <Box align="center" my={4}>
