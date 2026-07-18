@@ -27,7 +27,7 @@ const Page = () => {
           <Heading as="h2" variant="page-title">
             Tom Graewe
           </Heading>
-          <p>Graduate Student / Teaching Assistant / Researcher</p>
+          <p>Graduate Teaching Assistant / Intern @ Leidos</p>
         </Box>
         <Box 
           flexShrink={0} 
@@ -87,7 +87,7 @@ const Page = () => {
         </BioSection>
         <BioSection>
         <BioYear>2024</BioYear>
-        Interned over the summer, contributing to a datacenter renovation
+        IT Infrasturcture Intern @ Purdue
         </BioSection>
         <BioSection>
         <BioYear>2025</BioYear>
@@ -95,7 +95,7 @@ const Page = () => {
         </BioSection>
         <BioSection>
         <BioYear>2026</BioYear>
-        Began honeynet research project
+        Sysadmin Intern @ Leidos
         </BioSection>
       </Section>
 
@@ -144,13 +144,13 @@ const Page = () => {
         </Heading>
         <List>
         <ListItem>
-            <Link href="mailto:tommaso.graewe@gmail.com" target="_blank">
+            <Link href="mailto:tgraewe@purdue.edu" target="_blank">
               <Button
                 variant="ghost"
                 colorScheme="green"
                 leftIcon={<AiOutlineMail/>}
                 >
-                tommaso.graewe@gmail.com
+                tgraewe@purdue.edu
               </Button>
             </Link>
             </ListItem>
