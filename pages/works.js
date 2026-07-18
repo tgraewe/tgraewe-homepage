@@ -77,20 +77,20 @@ const Works = () => {
               Home Infrastructure Lab.
             </WorkGridItem>
           </Section>
-          */}
+          
           
           
         </SimpleGrid>
         <Divider my={6} />
 
-        {/*<Heading as="h3" fontSize={20} mb={4}>
+        <Heading as="h3" fontSize={20} mb={4}>
           Collaborations
         </Heading>
         <SimpleGrid columns={[1, 1, 2]} gap={6}>
           <Section delay={0.4}>
             
           </Section>
-        </SimpleGrid>*/}
+        </SimpleGrid>
         <Heading as="h3" fontSize={20} mb={4}>
           Websites
         </Heading>
@@ -128,7 +128,7 @@ const Works = () => {
           Old projects
         </Heading>
         <SimpleGrid columns={[1, 1, 2]} gap={6}>
-          {/*
+          {
           <Section delay={0.4}>
             <WorkGridItem 
               id="oldsite" 
@@ -138,7 +138,7 @@ const Works = () => {
               My first portfolio.
             </WorkGridItem>
           </Section>
-          */}
+          }
           <Section delay={0.4}>
             <WorkGridItem 
               id="raspi" 
@@ -156,7 +156,7 @@ const Works = () => {
             >
               A custom personal computer
             </WorkGridItem>
-          </Section>
+          </Section>*/}
         </SimpleGrid>
       </Container>
     </Layout>
