@@ -20,14 +20,14 @@ const Page = () => {
         textAlign="center"
         bg={useColorModeValue('whiteAlpha.500', 'whiteAlpha.200')}
         css={{ backdropFilter: 'blur(10px)' }}>
-        Hello, I&apos;m an MS studying Network Infrastructure @ Purdue
+        Hello, I&apos;m a Master's student @ Purdue
       </Box>
       <Box display={{ md: 'flex' }}>
         <Box flexGrow={1}>
           <Heading as="h2" variant="page-title">
-            Tom Graewe
+            Tommaso Graewe
           </Heading>
-          <p>Graduate Teaching Assistant / Intern @ Leidos</p>
+          <p>System Administrator @ Leidos / MS in Network Security</p>
         </Box>
         <Box 
           flexShrink={0} 
@@ -49,16 +49,7 @@ const Page = () => {
         About me
       </Heading>
         <Paragraph>
-          I am a graduate student at Purdue University pursuing a Master of Science, with an expected graduation in Spring 2027. 
-          My primary focus is on building and managing reliable networked systems.
-        </Paragraph>
-       <Paragraph> 
-          I enjoy designing and deploying environments, then optimizing them to ensure they operate efficiently. 
-          I value stability and performance first, followed by layering in security access controls to strengthen systems over time. 
-        </Paragraph>
-        <Paragraph>
-          I have hands-on experience working with Linux systems, network configurations, and network troubleshooting. 
-          I'm primarily interested in roles that allow me to work directly with systems and learn best practices for maintaining secure, dependable environments.
+        
        </Paragraph>
         <Box align="center" my={4}>
           <Button
@@ -94,7 +85,7 @@ const Page = () => {
         </BioSection>
         <BioSection>
         <BioYear>2026</BioYear>
-        Sysadmin Intern @ Leidos
+        System Administrator Intern @ Leidos
         </BioSection>
       </Section>
 
@@ -102,10 +93,11 @@ const Page = () => {
         <Heading as="h3" variant="section-title">
           My Interests
         </Heading>
-        <Paragraph> PC Building, Homelab tinkering, {' '}
-          Film analysis, {' '}
-          Coffee tasting, {' '} 
-          Speedrunning games.
+        <Paragraph> 
+          PC Building, 
+          Homelab tinkering, {' '}
+          Open source tech, {' '}
+          Coffee brewing.
         </Paragraph>
       </Section>
 
