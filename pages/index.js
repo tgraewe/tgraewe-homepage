@@ -77,7 +77,7 @@ const Page = () => {
         </BioSection>
         <BioSection>
         <BioYear>2024</BioYear>
-        IT Infrasturcture Intern @ Purdue
+        IT Infrastructure Intern @ Purdue
         </BioSection>
         <BioSection>
         <BioYear>2025</BioYear>
