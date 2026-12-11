@@ -5,7 +5,7 @@
   "homepage": "https://tgraewe.github.io/homepage",
   "scripts": {
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
+    "deploy": "gh-pages -d out",
     "dev": "next dev -H 0.0.0.0",
     "bd": "next build && gh-pages -d build",
     "build": "next build",
@@ -22,14 +22,14 @@
     "@emotion/react": "^11.11.4",
     "@emotion/styled": "^11.11.5",
     "framer-motion": "^11.1.8",
-    "next": "^14.2.3",
+    "next": "^16.4.6",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-icons": "^5.2.1"
   },
   "devDependencies": {
-    "eslint": "^8.57.0",
-    "eslint-config-next": "^14.2.3",
+    "eslint": "^10.16.0",
+    "eslint-config-next": "^16.4.6",
     "gh-pages": "^6.1.1",
     "prettier": "^3.2.5"
   }
